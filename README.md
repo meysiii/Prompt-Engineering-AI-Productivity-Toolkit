@@ -1,39 +1,88 @@
 # Prompt Engineering & AI Productivity Toolkit
 
-Beginner internship project (06–10 December 2026).
+**Developed by: M.S. Meysintha**
 
-## What this project demonstrates
-- Zero-shot and few-shot prompting.
-- Role, context, instructions, constraints and output formats.
-- Structured JSON output.
-- Summarisation, classification and content generation.
-- AI-assisted coding/debugging.
-- Reusable workflows for email, resume and research assistance.
-- Prompt evaluation and basic unit tests.
+## About the Project
 
-## Run
-Requires Python 3.9+. No third-party packages or API key are required.
+The Prompt Engineering & AI Productivity Toolkit is a Python-based project developed as part of my Generative AI Internship at Codomax Digital Solutions.
+
+The project focuses on understanding and applying different prompt engineering techniques to improve the quality, clarity, and usefulness of AI-generated responses.
+
+It provides reusable prompt templates for everyday productivity tasks such as summarization, classification, email writing, resume assistance, coding, debugging, and research.
+
+## Objectives
+
+- Understand Zero-shot and Few-shot Prompting.
+- Learn role-based and context-based prompting.
+- Generate structured outputs using JSON.
+- Explore AI-assisted coding and debugging.
+- Create reusable prompts for everyday productivity tasks.
+- Evaluate prompt quality and improve AI responses.
+
+## Features
+
+- Zero-shot Prompting
+- Few-shot Prompting
+- Text Summarization
+- JSON-based Text Classification
+- AI Email Writer
+- Resume Assistance
+- Coding and Debugging Assistant
+- Research Assistant
+
+## Technologies Used
+
+- Python
+- Generative AI Concepts
+- Prompt Engineering
+- JSON
+- Git and GitHub
+
+## Project Structure
+
+- `toolkit.py` – Python functions for building reusable prompts.
+- `zero_shot.md` – Zero-shot prompting template.
+- `few_shot.md` – Few-shot prompting template.
+- `summarization.md` – Text summarization template.
+- `classification_json.md` – JSON classification template.
+- `email_writer.md` – Email writing template.
+- `resume_helper.md` – Resume assistance template.
+- `coding_debugging.md` – Coding and debugging template.
+- `research_assistant.md` – Research assistance template.
+- `evaluation_report.md` – Prompt evaluation report.
+- `test_toolkit.py` – Unit tests.
+- `sample_inputs.json` – Sample input data.
+- `requirements.txt` – Project dependencies.
+
+## How to Run
+
+1. Download or clone this repository.
+2. Open the project folder in VS Code or a terminal.
+3. Run the following command:
 
 ```bash
 python toolkit.py
+```
+
+4. To execute the unit tests:
+
+```bash
 python -m unittest test_toolkit.py -v
 ```
 
-This toolkit builds reusable prompts; it does not call an AI model automatically. Copy a prompt into an approved AI assistant, test it, and record actual results in `evaluation_report.md`.
+## Learning Outcomes
 
-## Prompt design pattern
-A strong prompt states the role, context, task, constraints and output format. Few-shot prompts additionally include examples. For JSON responses, always parse and validate the returned data because a prompt alone cannot guarantee valid JSON.
+Through this project, I gained practical knowledge of prompt engineering techniques, reusable prompt design, structured AI outputs, and AI-assisted productivity workflows.
 
-## Responsible AI
-Do not enter passwords, private keys, confidential information or unnecessary personal data into public AI tools. Verify factual claims and research sources. Review generated code before running it. Never invent resume qualifications or achievements. Keep human oversight for important decisions.
+I also learned how to organize Python projects, create reusable modules, and test prompt-building functions.
 
-## References
-- https://developers.openai.com/api/docs/guides/prompt-engineering
-- https://developers.openai.com/api/docs/guides/prompting
-- https://huggingface.co/docs/transformers
+## Internship
 
-## Submission checklist
-- [ ] Upload these files to a GitHub repository.
-- [ ] Run the unit tests.
-- [ ] Test prompts and complete the evaluation report using real outputs.
-- [ ] Publish a LinkedIn post and tag Codomax Digital Solutions.
+**Organization:** Codomax Digital Solutions  
+**Module:** Module 02 – Prompt Engineering & AI Productivity  
+**Duration:** 06 December 2026 – 10 December 2026
+
+---
+
+**Author: M.S. Meysintha**  
+B.E. Computer Science and Engineering
