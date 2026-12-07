@@ -1,0 +1,6 @@
+{
+  "summarization_input": "The meeting was held Monday. The redesign is due 15 December. Anu will draft the homepage and Ravi will test the mobile layout.",
+  "classification_input": "I was charged twice for the same subscription.",
+  "generation_task": "Write a polite follow-up email about an internship application.",
+  "coding_error": "NameError: name 'total' is not defined"
+}
